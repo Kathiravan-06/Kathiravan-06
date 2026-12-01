@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="assets/name-animation.svg" alt="Hi, I'm Kathiravan E" width="100%" />
+  <img src="assert/name-animation.svg" alt="Hi, I'm Kathiravan E" width="100%" />
 </h1>
 
 🚀 **Aspiring Software Engineer | Java Developer | Full-Stack Development Enthusiast**
@@ -55,24 +55,24 @@ I enjoy developing applications, exploring emerging technologies, solving progra
   <tr>
     <td align="center" width="50%">
       <h3>🌍 Disaster Preparedness Education System</h3>
-      <img src="assets/disaster-demo.svg" alt="Disaster Preparedness Education System demo" width="100%" />
+      <img src="assert/disaster-demo.svg" alt="Disaster Preparedness Education System demo" width="100%" />
       <sub>HTML · CSS · JavaScript · LocalStorage · Leaflet</sub>
     </td>
     <td align="center" width="50%">
       <h3>🍚 Smart Ration Distribution System</h3>
-      <img src="assets/ration-demo.svg" alt="Smart Ration Distribution System demo" width="100%" />
+      <img src="assert/ration-demo.svg" alt="Smart Ration Distribution System demo" width="100%" />
       <sub>Arduino Uno · ESP8266 · RFID · Servo Motor · DC Motor · LCD</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <h3>🏠 Bluetooth Smart Home Automation</h3>
-      <img src="assets/smarthome-demo.svg" alt="Bluetooth Smart Home Automation demo" width="100%" />
+      <img src="assert/smarthome-demo.svg" alt="Bluetooth Smart Home Automation demo" width="100%" />
       <sub>Embedded Systems · Arduino · Bluetooth</sub>
     </td>
     <td align="center" width="50%">
       <h3>🚗 Smart Road Safety & Accident Prevention</h3>
-      <img src="assets/roadsafety-demo.svg" alt="Smart Road Safety hairpin bend demo" width="100%" />
+      <img src="assert/roadsafety-demo.svg" alt="Smart Road Safety hairpin bend demo" width="100%" />
       <sub>Embedded Systems · Sensors · Traffic Signals</sub>
     </td>
   </tr>
