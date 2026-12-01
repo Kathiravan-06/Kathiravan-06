@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="assert/name-animation.svg" alt="Hi, I'm Kathiravan E" width="100%" />
+  <img src="assert/name-cursive-border.svg" alt="Hi, I'm Kathiravan E" width="100%" />
 </h1>
 
 🚀 **Aspiring Software Engineer | Java Developer | Full-Stack Development Enthusiast**
@@ -96,10 +96,6 @@ I enjoy developing applications, exploring emerging technologies, solving progra
 - 🎤 Presented technical papers on Autonomous Drones and AI-Powered Smart Interview and Fraud Detection.
 - 👨‍💼 Placement Coordinator.
 - 🚀 Participated in Smart India Hackathon (SIH 2025).
-
-## 🎯 Career Objective
-
-Aspiring Software Engineer seeking opportunities to apply my programming knowledge, technical skills, and problem-solving abilities to develop innovative software solutions while continuously learning and growing in the technology industry.
 
 ## ⚡ Beyond Coding
 
