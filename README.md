@@ -45,7 +45,6 @@ I enjoy developing applications, exploring emerging technologies, solving progra
 ### 🧠 Core Concepts
 - Object-Oriented Programming (OOP)
 - Data Structures & Algorithms (DSA)
-- Problem Solving
 - Computer Fundamentals
 - Embedded Systems & IoT
 
