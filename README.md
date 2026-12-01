@@ -1,4 +1,6 @@
-# Hi 👋, I'm Kathiravan E
+<h1 align="center">
+  <img src="assets/name-animation.svg" alt="Hi, I'm Kathiravan E" width="100%" />
+</h1>
 
 🚀 **Aspiring Software Engineer | Java Developer | Full-Stack Development Enthusiast**
 
@@ -49,52 +51,32 @@ I enjoy developing applications, exploring emerging technologies, solving progra
 
 ## 🚀 Featured Projects
 
-### 🌍 Disaster Preparedness and Response Education System
-
-An educational web application designed to teach school and college students about disaster preparedness, safety measures, and emergency response.
-
-**Key Features:**
-- Educational modules covering different natural disasters.
-- Interactive disaster awareness quizzes.
-- Disaster survival mini-games.
-- Knowledge base with safety guidelines.
-- Student progress tracking and achievement badges.
-- Interactive map and emergency assistance features.
-
-**Technologies:** HTML, CSS, JavaScript, LocalStorage, Leaflet
-
-### 🍚 Smart Ration Distribution System
-
-An IoT-based automated ration distribution system designed to improve transparency, efficiency, and accuracy in public distribution.
-
-**Key Features:**
-- Automated ration dispensing.
-- RFID-based user identification.
-- Motor and servo-controlled distribution.
-- LCD display for system information.
-- Wireless connectivity using ESP8266.
-
-**Technologies:** Arduino Uno, ESP8266, RFID, Servo Motor, DC Motor, LCD
-
-### 🏠 Bluetooth-Controlled Smart Home Automation System
-
-An embedded system project focused on controlling home appliances through Bluetooth communication.
-
-**Key Features:**
-- Wireless appliance control.
-- Bluetooth-based communication.
-- Microcontroller-based automation.
-
-**Technologies:** Embedded Systems, Arduino, Bluetooth
-
-### 🚗 Smart Road Safety and Vehicle Accident Prevention System
-
-A technology-oriented project focused on improving road safety and reducing accident risks, particularly on mountainous roads.
-
-**Focus Areas:**
-- Road safety improvement.
-- Accident prevention.
-- Smart monitoring and safety solutions.
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <h3>🌍 Disaster Preparedness Education System</h3>
+      <img src="assets/disaster-demo.svg" alt="Disaster Preparedness Education System demo" width="100%" />
+      <sub>HTML · CSS · JavaScript · LocalStorage · Leaflet</sub>
+    </td>
+    <td align="center" width="50%">
+      <h3>🍚 Smart Ration Distribution System</h3>
+      <img src="assets/ration-demo.svg" alt="Smart Ration Distribution System demo" width="100%" />
+      <sub>Arduino Uno · ESP8266 · RFID · Servo Motor · DC Motor · LCD</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <h3>🏠 Bluetooth Smart Home Automation</h3>
+      <img src="assets/smarthome-demo.svg" alt="Bluetooth Smart Home Automation demo" width="100%" />
+      <sub>Embedded Systems · Arduino · Bluetooth</sub>
+    </td>
+    <td align="center" width="50%">
+      <h3>🚗 Smart Road Safety & Accident Prevention</h3>
+      <img src="assets/roadsafety-demo.svg" alt="Smart Road Safety hairpin bend demo" width="100%" />
+      <sub>Embedded Systems · Sensors · Traffic Signals</sub>
+    </td>
+  </tr>
+</table>
 
 ## 💼 Internship Experience
 
@@ -114,7 +96,6 @@ A technology-oriented project focused on improving road safety and reducing acci
 - 🥈 Runner-up – Tech Connections.
 - 🎤 Presented technical papers on Autonomous Drones and AI-Powered Smart Interview and Fraud Detection.
 - 👨‍💼 Placement Coordinator.
-- 🤝 Class Representative.
 - 🚀 Participated in Smart India Hackathon (SIH 2025).
 
 ## 🎯 Career Objective
