@@ -104,11 +104,6 @@ I enjoy developing applications, exploring emerging technologies, solving progra
 - 🧩 Enjoy solving programming challenges.
 - 🌱 Always curious to learn something new.
 
----
-
-**"Turning ideas into reality, one line of code at a time."** 🚀
-
-
 ## 🌐 Coding & Learning Profiles
 
 <p align="left">
@@ -119,3 +114,7 @@ I enjoy developing applications, exploring emerging technologies, solving progra
     <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
 </p>
+
+---
+
+**"Turning ideas into reality, one line of code at a time."** 🚀
