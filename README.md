@@ -113,10 +113,9 @@ I enjoy developing applications, exploring emerging technologies, solving progra
 
 <p align="left">
   <a href="https://www.salesforce.com/trailblazer/kathir2005">
-    ☁️ Salesforce Trailhead
+    <img src="https://img.shields.io/badge/Salesforce-Trailhead-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" />
   </a>
-  <br/>
-  <a href="https://leetcode.com/u/Kathiravan_E/">
-    💻 LeetCode
+  <a href="https://leetcode.com/u/Kathiravan_E">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
 </p>
