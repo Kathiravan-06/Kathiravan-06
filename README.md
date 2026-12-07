@@ -107,3 +107,14 @@ I enjoy developing applications, exploring emerging technologies, solving progra
 ---
 
 **"Turning ideas into reality, one line of code at a time."** 🚀
+
+## 🌐 Coding & Learning Profiles
+
+<p align="left">
+  <a href="YOUR_TRAILHEAD_PROFILE_URL">
+    <img src="https://img.shields.io/badge/Salesforce-Trailhead-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" />
+  </a>
+  <a href="YOUR_LEETCODE_PROFILE_URL">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
