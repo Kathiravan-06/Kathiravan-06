@@ -22,25 +22,30 @@ I enjoy developing applications, exploring emerging technologies, solving progra
 
 ## 🛠️ Tech Stack
 
+## 💻 Technical Skills
+
+\<table> \<tr> \<td width="50%" valign="top">
+
 ### 💻 Programming Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,js,c" />
-</p>
 
-### 🌐 Web Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>
-
-### 🗄️ Database & Backend
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,firebase" />
-</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=java,js,c](https://skillicons.dev/icons?i=java,js,c)" /> \</p>
 
 ### 🔧 Tools & Platforms
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,arduino" />
-</p>
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,arduino](https://skillicons.dev/icons?i=git,github,vscode,arduino,cursor)" /> \</p>
+
+\</td> \<td width="50%" valign="top">
+
+### 🌐 Web Development
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" /> \</p>
+
+### 🗄️ Database & Backend
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mysql,firebase](https://skillicons.dev/icons?i=mysql,firebase)" /> \</p>
+
+\</td> \</tr> \</table>
+
 
 ### 🧠 Core Concepts
 - Object-Oriented Programming (OOP)
