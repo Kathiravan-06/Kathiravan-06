@@ -4,9 +4,9 @@
 
 🚀 **Aspiring Software Engineer | Java Developer | Full-Stack Development Enthusiast**
 
-I'm an Electronics and Communication Engineering student passionate about software development, problem-solving, and building practical technology solutions.
+👉 I'm an Electronics and Communication Engineering student passionate about software development, problem-solving, and building practical technology solutions.
 
-I enjoy developing applications, exploring emerging technologies, solving programming challenges, and transforming ideas into real-world projects.
+👉 I enjoy developing applications, exploring emerging technologies, solving programming challenges, and transforming ideas into real-world projects.
 
 ## 👨‍💻 About Me
 
@@ -14,44 +14,44 @@ I enjoy developing applications, exploring emerging technologies, solving progra
 - 💻 Interested in Software Development, Full-Stack Development, and Artificial Intelligence.
 - ☕ Skilled in Java programming and object-oriented programming concepts.
 - 🌐 Interested in building responsive and interactive web applications.
-- 🧠 Practicing Data Structures & Algorithms and problem-solving.
-- 🌱 Continuously improving my Java, JavaScript, SQL, and web development skills.
-- 🔍 Passionate about exploring new technologies and learning through hands-on projects.
-- 🚀 Preparing for software development and technical career opportunities.
-- ⚡ Believe in learning by building projects and solving real-world problems.
 
 ## 🛠️ Tech Stack
 
-## 💻 Technical Skills
-
-\<table> \<tr> \<td width="50%" valign="top">
+<table width="1024">
+<tr>
+<td width="512" valign="top">
 
 ### 💻 Programming Languages
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=java,js,c](https://skillicons.dev/icons?i=java,js,c)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,js,c" />
+</p>
 
 ### 🔧 Tools & Platforms
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,arduino](https://skillicons.dev/icons?i=git,github,vscode,arduino,cursor)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,arduino" />
+  <img src="https://cdn.jsdelivr.net/gh/terravidhal/logoforge@main/logos/cursor/official-icon.svg" height="48" width="48" alt="Cursor" />
+</p>
 
-\</td> \<td width="50%" valign="top">
+</td>
+<td width="512" valign="top">
 
 ### 🌐 Web Development
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
 
-### 🗄️ Database & Backend
+### 🗄️ Database & Technologies
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mysql,firebase](https://skillicons.dev/icons?i=mysql,firebase)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,firebase" />
+</p>
 
-\</td> \</tr> \</table>
-
-
-### 🧠 Core Concepts
-- Object-Oriented Programming (OOP)
-- Data Structures & Algorithms (DSA)
-- Computer Fundamentals
-- Embedded Systems & IoT
+</td>
+</tr>
+</table>
 
 ## 🚀 Featured Projects
 
@@ -80,6 +80,15 @@ I enjoy developing applications, exploring emerging technologies, solving progra
       <sub>Embedded Systems · Sensors · Traffic Signals</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <h3>🌱 Cropsy</h3>
+      <img src="assert/cropsy-demo.svg" alt="Cropsy demo" width="100%" />
+      <sub> React · TypeScript · Vite · Tailwind CSS · Firebase ·
+  Google Gemini API · Open-Meteo · OpenWeatherMap ·
+  OpenStreetMap · Recharts</sub>
+    </td>
+  </tr>  
 </table>
 
 ## 💼 Internship Experience
@@ -90,7 +99,6 @@ I enjoy developing applications, exploring emerging technologies, solving progra
 
 - Developed responsive web pages.
 - Worked on frontend development.
-- Improved website layouts and user interfaces.
 - Performed debugging and troubleshooting.
 - Gained practical experience in web development.
 
@@ -120,6 +128,18 @@ I enjoy developing applications, exploring emerging technologies, solving progra
   </a>
 </p>
 
----
+## 🤝 Connect with Me
 
-**"Turning ideas into reality, one line of code at a time."** 🚀
+<p align="left">
+  <a href="mailto:kathiravaneswaramoorthy@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/Kathiravan-06">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/kathiravan061205/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+---
