@@ -126,6 +126,9 @@
   <a href="https://leetcode.com/u/Kathiravan_E">
     <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
+  <a href="https://www.hackerrank.com/profile/ekathiravan12">
+    <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+  </a>
 </p>
 
 ## 🤝 Connect with Me
